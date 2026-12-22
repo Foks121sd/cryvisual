@@ -1,0 +1,527 @@
+{
+  "version": "1.0.0",
+  "activeProfile": "VISUAL",
+  "perfProfile": "BALANCED",
+  "theme": {
+    "accent": "#7C5CFF",
+    "accent2": "#00D4FF",
+    "guiAlpha": 0.9,
+    "guiRadius": 16,
+    "guiBlur": 20,
+    "guiScale": 1,
+    "animSpeed": 1,
+    "fontSize": 13,
+    "fontFamily": "Inter",
+    "toggleStyle": "pill",
+    "openKey": "ShiftRight",
+    "openKeyLabel": "Right Shift"
+  },
+  "hudLayout": {
+    "watermark": {
+      "x": 16,
+      "y": 74,
+      "scale": 1,
+      "alpha": 0.82
+    },
+    "coords": {
+      "x": 16,
+      "y": 126,
+      "scale": 1,
+      "alpha": 0.8
+    },
+    "targetHud": {
+      "x": 420,
+      "y": 78,
+      "scale": 1,
+      "alpha": 0.88
+    },
+    "keystrokes": {
+      "x": 16,
+      "y": 205,
+      "scale": 1,
+      "alpha": 0.82
+    },
+    "armor": {
+      "x": 16,
+      "y": 390,
+      "scale": 1,
+      "alpha": 0.82
+    },
+    "potions": {
+      "x": 16,
+      "y": 515,
+      "scale": 1,
+      "alpha": 0.8
+    }
+  },
+  "modules": {
+    "targetHud": {
+      "enabled": true,
+      "settings": {
+        "style": "CRY Неон",
+        "heartStyle": "Неоновые",
+        "color": "#7C5CFF",
+        "lowColor": "#FF4D6D",
+        "alpha": 0.88,
+        "animSpeed": 1,
+        "showArmor": true
+      }
+    },
+    "crosshair": {
+      "enabled": true,
+      "settings": {
+        "style": "Перекрестие",
+        "color": "#00D4FF",
+        "size": 8,
+        "gap": 3,
+        "thickness": 1.8,
+        "dynamic": true
+      }
+    },
+    "cpsCounter": {
+      "enabled": true,
+      "settings": {
+        "color": "#7C5CFF",
+        "showRmb": true
+      }
+    },
+    "hitSound": {
+      "enabled": true,
+      "settings": {
+        "preset": "Кристалл",
+        "volume": 0.45,
+        "pitch": 1.15
+      }
+    },
+    "hitParticles": {
+      "enabled": true,
+      "settings": {
+        "shape": "Звёзды",
+        "color": "#00D4FF",
+        "amount": 14,
+        "speed": 1.2
+      }
+    },
+    "keystrokes": {
+      "enabled": true,
+      "settings": {
+        "color": "#7C5CFF",
+        "showMouse": true,
+        "showSpace": true
+      }
+    },
+    "comboCounter": {
+      "enabled": true,
+      "settings": {
+        "color": "#A855F7"
+      }
+    },
+    "attackCooldown": {
+      "enabled": true,
+      "settings": {
+        "color": "#22D3EE",
+        "mode": "Под прицелом"
+      }
+    },
+    "totemCounter": {
+      "enabled": true,
+      "settings": {
+        "warnLow": true,
+        "color": "#FBBF24"
+      }
+    },
+    "combatStats": {
+      "enabled": false,
+      "settings": {
+        "showDamage": true,
+        "showKills": true
+      }
+    },
+    "potionHud": {
+      "enabled": true,
+      "settings": {
+        "alpha": 0.8,
+        "compact": false
+      }
+    },
+    "pingDisplay": {
+      "enabled": true,
+      "settings": {
+        "color": "#34D399"
+      }
+    },
+    "playerEsp": {
+      "enabled": true,
+      "settings": {
+        "style": "Угловой",
+        "color": "#7C5CFF",
+        "color2": "#00D4FF",
+        "lineWidth": 1.8,
+        "alpha": 0.9,
+        "fill": true,
+        "glow": true,
+        "healthBar": true,
+        "nameTags": true
+      }
+    },
+    "mobEsp": {
+      "enabled": false,
+      "settings": {
+        "color": "#F43F5E",
+        "distance": 32
+      }
+    },
+    "itemEsp": {
+      "enabled": false,
+      "settings": {
+        "color": "#38BDF8",
+        "glow": true
+      }
+    },
+    "chestEsp": {
+      "enabled": false,
+      "settings": {
+        "color": "#F59E0B",
+        "alpha": 0.45
+      }
+    },
+    "chinaHat": {
+      "enabled": true,
+      "settings": {
+        "color": "#7C5CFF",
+        "color2": "#00D4FF",
+        "radius": 0.75,
+        "alpha": 0.78,
+        "spin": 0.9
+      }
+    },
+    "fullbright": {
+      "enabled": true,
+      "settings": {
+        "intensity": 1.25
+      }
+    },
+    "hitColor": {
+      "enabled": true,
+      "settings": {
+        "color": "#FF4D8D",
+        "alpha": 0.45
+      }
+    },
+    "damageIndicator": {
+      "enabled": true,
+      "settings": {
+        "color": "#FFFFFF",
+        "critColor": "#FFD166",
+        "scale": 1.1
+      }
+    },
+    "trajectory": {
+      "enabled": true,
+      "settings": {
+        "color": "#00D4FF",
+        "width": 2.2
+      }
+    },
+    "blockHighlight": {
+      "enabled": true,
+      "settings": {
+        "color": "#7C5CFF",
+        "alpha": 0.18
+      }
+    },
+    "customTime": {
+      "enabled": true,
+      "settings": {
+        "preset": "Ночь (Неон)"
+      }
+    },
+    "customWeather": {
+      "enabled": true,
+      "settings": {
+        "type": "Звёздная пыль",
+        "density": 0.9
+      }
+    },
+    "enchantGlint": {
+      "enabled": true,
+      "settings": {
+        "color": "#A855F7",
+        "speed": 1
+      }
+    },
+    "crystalVisuals": {
+      "enabled": true,
+      "settings": {
+        "scale": 0.9,
+        "color": "#EC4899"
+      }
+    },
+    "pearlIndicator": {
+      "enabled": true,
+      "settings": {
+        "color": "#38BDF8"
+      }
+    },
+    "itemPhysics": {
+      "enabled": true,
+      "settings": {
+        "spin": 1
+      }
+    },
+    "cosAura": {
+      "enabled": true,
+      "settings": {
+        "style": "Космическая",
+        "color": "#7C5CFF",
+        "color2": "#00D4FF",
+        "radius": 1.25,
+        "intensity": 1.1,
+        "speed": 1,
+        "alpha": 0.85,
+        "count": 28
+      }
+    },
+    "cosParticles": {
+      "enabled": true,
+      "settings": {
+        "shape": "Кристаллы",
+        "color": "#00D4FF",
+        "color2": "#C084FC",
+        "count": 32,
+        "size": 1.05,
+        "speed": 0.9,
+        "alpha": 0.8
+      }
+    },
+    "cosTrails": {
+      "enabled": true,
+      "settings": {
+        "style": "Градиентный",
+        "color": "#7C5CFF",
+        "color2": "#00D4FF",
+        "length": 34,
+        "width": 0.95,
+        "alpha": 0.85
+      }
+    },
+    "cosWings": {
+      "enabled": true,
+      "settings": {
+        "style": "Кристалл",
+        "color": "#7C5CFF",
+        "color2": "#00D4FF",
+        "scale": 1.05,
+        "alpha": 0.82
+      }
+    },
+    "cosHalo": {
+      "enabled": true,
+      "settings": {
+        "color": "#00D4FF",
+        "orbitColor": "#A855F7",
+        "orbits": 3,
+        "speed": 1.2
+      }
+    },
+    "cosJumpWave": {
+      "enabled": true,
+      "settings": {
+        "color": "#7C5CFF",
+        "radius": 1.8
+      }
+    },
+    "cosHandFx": {
+      "enabled": false,
+      "settings": {
+        "color": "#22D3EE",
+        "intensity": 0.7
+      }
+    },
+    "hudWatermark": {
+      "enabled": true,
+      "settings": {
+        "showPing": true,
+        "showTime": true,
+        "alpha": 0.82
+      }
+    },
+    "hudCoords": {
+      "enabled": true,
+      "settings": {
+        "showBiome": true,
+        "showDir": true
+      }
+    },
+    "hudArmor": {
+      "enabled": true,
+      "settings": {
+        "layout": "Вертикальный",
+        "warnLow": true
+      }
+    },
+    "hudSpeed": {
+      "enabled": true,
+      "settings": {
+        "color": "#00D4FF"
+      }
+    },
+    "hudMemory": {
+      "enabled": false,
+      "settings": {
+        "showPct": true
+      }
+    },
+    "hudClock": {
+      "enabled": false,
+      "settings": {
+        "showDay": true
+      }
+    },
+    "viewmodel": {
+      "enabled": true,
+      "settings": {
+        "x": 0.15,
+        "y": -0.05,
+        "z": 0,
+        "scale": 0.85,
+        "swingSpeed": 1.15
+      }
+    },
+    "customFov": {
+      "enabled": false,
+      "settings": {
+        "fov": 90,
+        "noDynamic": true
+      }
+    },
+    "zoom": {
+      "enabled": true,
+      "settings": {
+        "factor": 4,
+        "smooth": true
+      }
+    },
+    "noHurtCam": {
+      "enabled": true,
+      "settings": {
+        "amount": 0
+      }
+    },
+    "noBobbing": {
+      "enabled": false,
+      "settings": {}
+    },
+    "sprintToggle": {
+      "enabled": true,
+      "settings": {
+        "indicator": true
+      }
+    },
+    "sneakIndicator": {
+      "enabled": false,
+      "settings": {
+        "color": "#FBBF24"
+      }
+    },
+    "directionHud": {
+      "enabled": true,
+      "settings": {
+        "color": "#7C5CFF"
+      }
+    },
+    "jumpIndicator": {
+      "enabled": false,
+      "settings": {
+        "color": "#38BDF8"
+      }
+    },
+    "lightLevel": {
+      "enabled": true,
+      "settings": {
+        "warnZero": true
+      }
+    },
+    "blockInfo": {
+      "enabled": true,
+      "settings": {
+        "showTool": true
+      }
+    },
+    "worldStats": {
+      "enabled": false,
+      "settings": {}
+    },
+    "durabilityWarn": {
+      "enabled": true,
+      "settings": {
+        "threshold": 15,
+        "sound": true
+      }
+    },
+    "mobHealthHud": {
+      "enabled": true,
+      "settings": {
+        "color": "#F43F5E"
+      }
+    },
+    "saturationHud": {
+      "enabled": true,
+      "settings": {
+        "color": "#F59E0B"
+      }
+    },
+    "deathCoords": {
+      "enabled": true,
+      "settings": {
+        "limit": 10
+      }
+    },
+    "lowHpWarn": {
+      "enabled": true,
+      "settings": {
+        "threshold": 6
+      }
+    },
+    "enchantInfo": {
+      "enabled": false,
+      "settings": {}
+    },
+    "perfEntityCull": {
+      "enabled": true,
+      "settings": {
+        "dist": 48
+      }
+    },
+    "perfParticlePool": {
+      "enabled": true,
+      "settings": {
+        "maxParticles": 180
+      }
+    },
+    "perfAutoScale": {
+      "enabled": true,
+      "settings": {
+        "targetFps": 60
+      }
+    },
+    "perfHudThrottle": {
+      "enabled": true,
+      "settings": {
+        "interval": 250
+      }
+    },
+    "perfBlockEntity": {
+      "enabled": true,
+      "settings": {
+        "dist": 32
+      }
+    },
+    "perfFpsCap": {
+      "enabled": false,
+      "settings": {
+        "limit": 120
+      }
+    }
+  }
+}

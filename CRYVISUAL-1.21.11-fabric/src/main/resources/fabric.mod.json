@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "cryvisual",
+  "version": "${version}",
+  "name": "CRYVISUAL",
+  "description": "Премиальный клиентский мод: уникальные визуалы, косметика, HUD-редактор, честные PvP/PvE инструменты и оптимизация FPS.",
+  "authors": ["CRYVISUAL Team"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "ru.cryvisual.CryVisualClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": ">=0.141.6+1.21.11",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
